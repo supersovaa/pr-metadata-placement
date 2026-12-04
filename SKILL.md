@@ -7,6 +7,15 @@ description: Use when writing or reviewing repository documentation, PR descript
 
 For each statement being written or reviewed, choose its record by what it describes: a durable project fact or obligation, coordination for one PR, or the status and results of a CI run.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 文書の作成・改訂 | リポジトリ文書に判断や検証義務を記録する |
+| 運用・保守 | PR の本文やコメントを更新する |
+| レビュー | PR をレビューする |
+| レビュー | リポジトリ文書をレビューする |
+
 ## Core rule
 
 Choose the authoritative record by what the information describes:
