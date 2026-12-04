@@ -12,7 +12,7 @@ For each statement being written or reviewed, choose its record by what it descr
 | 大分類 | 詳細分類 |
 | --- | --- |
 | 文書の作成・改訂 | リポジトリ文書に判断や検証義務を記録する |
-| 運用・保守 | PR の本文やコメントを更新する |
+| 運用・保守 | PR の本文やコメントを書く |
 | レビュー | PR をレビューする |
 | レビュー | リポジトリ文書をレビューする |
 
